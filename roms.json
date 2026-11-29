@@ -4,7 +4,26 @@
       "brand": "Google",
       "codename": "panther",
       "name": "Pixel 7",
-      "roms": []
+      "roms": [
+        {
+          "id": "panther-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/panther-cp4a.261105.040.a1-factory-fc8d5970.zip",
+          "sha256": "fc8d597021eb0a1e5d50acfdfaebf66ad68ea10392c4ed560da0eac77ef942a3",
+          "size_gb": 3.66
+        },
+        {
+          "id": "panther-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/panther-ota-cp4a.261105.040.a1-8cb06e84.zip",
+          "sha256": "8cb06e848caf45d21b2ea224406e5cb8e97e0088e8b1ecd9cade395e15ed0259",
+          "size_gb": 2.91
+        }
+      ]
     },
     {
       "brand": "Google",
