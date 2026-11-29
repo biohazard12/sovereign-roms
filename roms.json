@@ -27,9 +27,353 @@
     },
     {
       "brand": "Google",
+      "codename": "cheetah",
+      "name": "Pixel 7 Pro",
+      "roms": [
+        {
+          "id": "cheetah-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/cheetah-cp4a.261105.040.a1-factory-b255f8dd.zip",
+          "sha256": "b255f8dd30041fad74cb4985f26770b37643914f9fa5eea5a18b1f92e0b45e91",
+          "size_gb": 3.67
+        },
+        {
+          "id": "cheetah-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/cheetah-ota-cp4a.261105.040.a1-823d31ce.zip",
+          "sha256": "823d31cea3ec93a074fafd861c3eb0f213619c20b6653749f3b5b3e9d0bbc006",
+          "size_gb": 2.93
+        }
+      ]
+    },
+    {
+      "brand": "Google",
+      "codename": "lynx",
+      "name": "Pixel 7a",
+      "roms": [
+        {
+          "id": "lynx-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/lynx-cp4a.261105.040.a1-factory-82255bd4.zip",
+          "sha256": "82255bd4105d749a20c80a13e52bdb66e40ac4d85c307cfed72fa2e0616eafd9",
+          "size_gb": 3.64
+        },
+        {
+          "id": "lynx-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/lynx-ota-cp4a.261105.040.a1-df64c1f0.zip",
+          "sha256": "df64c1f055907c9b9a4333d09e0353bc8ac442c8d0a0343cffc0371d09db84b6",
+          "size_gb": 2.9
+        }
+      ]
+    },
+    {
+      "brand": "Google",
+      "codename": "shiba",
+      "name": "Pixel 8",
+      "roms": [
+        {
+          "id": "shiba-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/shiba-cp4a.261105.040.a1-factory-b63bfa82.zip",
+          "sha256": "b63bfa82554acbeb11c515acae78451a44337920d465270a564e7227bb1667e3",
+          "size_gb": 3.76
+        },
+        {
+          "id": "shiba-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/shiba-ota-cp4a.261105.040.a1-daf6f65f.zip",
+          "sha256": "daf6f65fd5834bcd01e151a7132c211236b064f838c6cee48dbf8197cc898956",
+          "size_gb": 2.98
+        }
+      ]
+    },
+    {
+      "brand": "Google",
+      "codename": "husky",
+      "name": "Pixel 8 Pro",
+      "roms": [
+        {
+          "id": "husky-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/husky-cp4a.261105.040.a1-factory-03e02c8b.zip",
+          "sha256": "03e02c8b011c39546f058af2f9195a7ed0494b74e9dd253c37c576adc8b1a277",
+          "size_gb": 3.76
+        },
+        {
+          "id": "husky-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/husky-ota-cp4a.261105.040.a1-19889631.zip",
+          "sha256": "19889631becd031583dec70f5cfc5370bc07fad85b3a681c33c2d31effdf10a6",
+          "size_gb": 2.99
+        }
+      ]
+    },
+    {
+      "brand": "Google",
+      "codename": "akita",
+      "name": "Pixel 8a",
+      "roms": [
+        {
+          "id": "akita-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/akita-cp4a.261105.040.a1-factory-4a6a21e9.zip",
+          "sha256": "4a6a21e9ee0f2c5c3421a28edc270ce01dfeb62356234a70eae17b021e614a62",
+          "size_gb": 3.71
+        },
+        {
+          "id": "akita-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/akita-ota-cp4a.261105.040.a1-aa020a42.zip",
+          "sha256": "aa020a4270105a497a7fcc72ad3625d316ca57ae29534539f4144609b4f242c9",
+          "size_gb": 2.94
+        }
+      ]
+    },
+    {
+      "brand": "Google",
       "codename": "tokay",
       "name": "Pixel 9",
-      "roms": []
+      "roms": [
+        {
+          "id": "tokay-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/tokay-cp4a.261105.040.a1-factory-56a748a0.zip",
+          "sha256": "56a748a02918c5df59a0adc6b7334fa8e063becf38039a5e6732cf65115c6994",
+          "size_gb": 4.03
+        },
+        {
+          "id": "tokay-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/tokay-ota-cp4a.261105.040.a1-1453afe2.zip",
+          "sha256": "1453afe2ee0770392b6bd2fb46df83ef46b391b4d6f3e4b37f7cd23623b24b14",
+          "size_gb": 3.15
+        }
+      ]
+    },
+    {
+      "brand": "Google",
+      "codename": "caiman",
+      "name": "Pixel 9 Pro",
+      "roms": [
+        {
+          "id": "caiman-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/caiman-cp4a.261105.040.a1-factory-fb19806d.zip",
+          "sha256": "fb19806d2d32a41a66f5d11bf10c0b93e1bc7172f077c83c6ffebec1dd5d4ca9",
+          "size_gb": 4.03
+        },
+        {
+          "id": "caiman-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/caiman-ota-cp4a.261105.040.a1-24f2da17.zip",
+          "sha256": "24f2da17aa136bac9a95fcda7ae3a51a21ac47c79f78032666073e8248d8c36f",
+          "size_gb": 3.15
+        }
+      ]
+    },
+    {
+      "brand": "Google",
+      "codename": "komodo",
+      "name": "Pixel 9 Pro XL",
+      "roms": [
+        {
+          "id": "komodo-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/komodo-cp4a.261105.040.a1-factory-ef15b7ca.zip",
+          "sha256": "ef15b7ca51ba393a836cbb07727d9b24aeecec80a9a40b11d5fe0dcef63a3aa5",
+          "size_gb": 4.03
+        },
+        {
+          "id": "komodo-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/komodo-ota-cp4a.261105.040.a1-e1740855.zip",
+          "sha256": "e174085532dbb9e588c67d489b5f4d0165a2d7dfaa6051984e5b38422fb24266",
+          "size_gb": 3.17
+        }
+      ]
+    },
+    {
+      "brand": "Google",
+      "codename": "comet",
+      "name": "Pixel 9 Pro Fold",
+      "roms": [
+        {
+          "id": "comet-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/comet-cp4a.261105.040.a1-factory-f31faaf6.zip",
+          "sha256": "f31faaf6c361a51e2bd6a326ca7821640a9bad901b77a862af786ec83dbb87d3",
+          "size_gb": 3.95
+        },
+        {
+          "id": "comet-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/comet-ota-cp4a.261105.040.a1-3bc5d483.zip",
+          "sha256": "3bc5d483a80a577007b0976f5fe04c2813c8c90852077db8813dca62e04763e5",
+          "size_gb": 3.11
+        }
+      ]
+    },
+    {
+      "brand": "Google",
+      "codename": "tegu",
+      "name": "Pixel 9a",
+      "roms": [
+        {
+          "id": "tegu-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/tegu-cp4a.261105.040.a1-factory-c2c4d4f6.zip",
+          "sha256": "c2c4d4f64f0c33a1a1737af17517a4eacb9910e42c579327bcc484707fcf7bb9",
+          "size_gb": 3.94
+        },
+        {
+          "id": "tegu-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/tegu-ota-cp4a.261105.040.a1-6d62f4cc.zip",
+          "sha256": "6d62f4ccd501443ed1542e8d5053e4f688793b67ae8a9164a269a2e5f39be724",
+          "size_gb": 3.15
+        }
+      ]
+    },
+    {
+      "brand": "Google",
+      "codename": "frankel",
+      "name": "Pixel 10",
+      "roms": [
+        {
+          "id": "frankel-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/frankel-cp4a.261105.040.a1-factory-d7821c4c.zip",
+          "sha256": "d7821c4cb413e5f5f317b5e861ed1efe866d5d96f111b603285b517b748e002e",
+          "size_gb": 10.67
+        },
+        {
+          "id": "frankel-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/frankel-ota-cp4a.261105.040.a1-47547d9a.zip",
+          "sha256": "47547d9a88e1193667a1ed25ce2e9d54b1b9ef656c16ced00159a2eb480cc575",
+          "size_gb": 3.37
+        }
+      ]
+    },
+    {
+      "brand": "Google",
+      "codename": "blazer",
+      "name": "Pixel 10 Pro",
+      "roms": [
+        {
+          "id": "blazer-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/blazer-cp4a.261105.040.a1-factory-29470c27.zip",
+          "sha256": "29470c27526be300f518dd497d8450e7a993f09ff407b4813f0c8b043f88ff49",
+          "size_gb": 10.65
+        },
+        {
+          "id": "blazer-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/blazer-ota-cp4a.261105.040.a1-40bbd90f.zip",
+          "sha256": "40bbd90f823f526d0245d0952ef926c6f935ca8c80bc5be7745acb5355d5f5d5",
+          "size_gb": 3.37
+        }
+      ]
+    },
+    {
+      "brand": "Google",
+      "codename": "mustang",
+      "name": "Pixel 10 Pro XL",
+      "roms": [
+        {
+          "id": "mustang-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/mustang-cp4a.261105.040.a1-factory-92ffc289.zip",
+          "sha256": "92ffc289837894d19ac1e91eb14b2718be597105dcfa4513c5403f5efb1f19df",
+          "size_gb": 10.66
+        },
+        {
+          "id": "mustang-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/mustang-ota-cp4a.261105.040.a1-739cd1e6.zip",
+          "sha256": "739cd1e6a989c28f008a975a5d6d159fdcc28a8c6f61c5040455f9f98ef0d0fb",
+          "size_gb": 3.37
+        }
+      ]
+    },
+    {
+      "brand": "Google",
+      "codename": "rango",
+      "name": "Pixel 10 Pro Fold",
+      "roms": [
+        {
+          "id": "rango-cp4a.261105.040.a1-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/rango-cp4a.261105.040.a1-factory-3fc4f4f2.zip",
+          "sha256": "3fc4f4f23ca01be4ba6b57bec9bcb5df28c98af6e61438b80846e728af0e3f2a",
+          "size_gb": 10.61
+        },
+        {
+          "id": "rango-cp4a.261105.040.a1-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261105.040.A1",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/rango-ota-cp4a.261105.040.a1-146023b3.zip",
+          "sha256": "146023b367af1cac5ed6b190f451b7648c3d15d1b3a2bba0c8458dcd2ed17e16",
+          "size_gb": 3.36
+        }
+      ]
     }
   ]
 }
