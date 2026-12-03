@@ -22,6 +22,24 @@
           "download_url": "https://dl.google.com/dl/android/aosp/panther-ota-cp4a.261105.040.a1-8cb06e84.zip",
           "sha256": "8cb06e848caf45d21b2ea224406e5cb8e97e0088e8b1ecd9cade395e15ed0259",
           "size_gb": 2.91
+        },
+        {
+          "id": "panther-cp4a.261205.008.b2-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/panther-cp4a.261205.008.b2-factory-1d28fc53.zip",
+          "sha256": "1d28fc5389274bd6239bf1ce1114f4ea2462452d4dc2350685a16293b5b7d557",
+          "size_gb": 3.66
+        },
+        {
+          "id": "panther-cp4a.261205.008.b2-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/panther-ota-cp4a.261205.008.b2-90dd3c90.zip",
+          "sha256": "90dd3c905839e7d7c715a2a632e35a00747bf6c23839a6daa700781605784430",
+          "size_gb": 2.91
         }
       ]
     },
@@ -46,6 +64,24 @@
           "type": "ota",
           "download_url": "https://dl.google.com/dl/android/aosp/cheetah-ota-cp4a.261105.040.a1-823d31ce.zip",
           "sha256": "823d31cea3ec93a074fafd861c3eb0f213619c20b6653749f3b5b3e9d0bbc006",
+          "size_gb": 2.93
+        },
+        {
+          "id": "cheetah-cp4a.261205.008.b2-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/cheetah-cp4a.261205.008.b2-factory-862d8cbe.zip",
+          "sha256": "862d8cbe33f712263652dc61cce5df69cb637c079f5c5a3ca0236d3457bdd326",
+          "size_gb": 3.67
+        },
+        {
+          "id": "cheetah-cp4a.261205.008.b2-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/cheetah-ota-cp4a.261205.008.b2-12c971bd.zip",
+          "sha256": "12c971bd022c9aaab400d4e298fd9318eef93455dd557585be53905d1a8d2fa6",
           "size_gb": 2.93
         }
       ]
@@ -72,6 +108,24 @@
           "download_url": "https://dl.google.com/dl/android/aosp/lynx-ota-cp4a.261105.040.a1-df64c1f0.zip",
           "sha256": "df64c1f055907c9b9a4333d09e0353bc8ac442c8d0a0343cffc0371d09db84b6",
           "size_gb": 2.9
+        },
+        {
+          "id": "lynx-cp4a.261205.008.b2-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/lynx-cp4a.261205.008.b2-factory-af7f74a7.zip",
+          "sha256": "af7f74a77f03e3675eae4c055532abbf3cbedaf3a3b4c2f6e054a833ea6d6d62",
+          "size_gb": 3.64
+        },
+        {
+          "id": "lynx-cp4a.261205.008.b2-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/lynx-ota-cp4a.261205.008.b2-6f962a67.zip",
+          "sha256": "6f962a672fbe8d5286114d632492c6bc15a44f9fc25f9871590b1e869847844f",
+          "size_gb": 2.9
         }
       ]
     },
@@ -96,6 +150,24 @@
           "type": "ota",
           "download_url": "https://dl.google.com/dl/android/aosp/shiba-ota-cp4a.261105.040.a1-daf6f65f.zip",
           "sha256": "daf6f65fd5834bcd01e151a7132c211236b064f838c6cee48dbf8197cc898956",
+          "size_gb": 2.98
+        },
+        {
+          "id": "shiba-cp4a.261205.008.b2-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/shiba-cp4a.261205.008.b2-factory-d6483c3b.zip",
+          "sha256": "d6483c3b9f21b55cded803a7e81d09bb5383f89c4eda45e3fa24970f05e41860",
+          "size_gb": 3.76
+        },
+        {
+          "id": "shiba-cp4a.261205.008.b2-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/shiba-ota-cp4a.261205.008.b2-a2eabacd.zip",
+          "sha256": "a2eabacde96f098fe99b4443d043de06061d4a5a908c213f24041ed4b97c80e3",
           "size_gb": 2.98
         }
       ]
@@ -122,6 +194,24 @@
           "download_url": "https://dl.google.com/dl/android/aosp/husky-ota-cp4a.261105.040.a1-19889631.zip",
           "sha256": "19889631becd031583dec70f5cfc5370bc07fad85b3a681c33c2d31effdf10a6",
           "size_gb": 2.99
+        },
+        {
+          "id": "husky-cp4a.261205.008.b2-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/husky-cp4a.261205.008.b2-factory-b9c1c892.zip",
+          "sha256": "b9c1c892c6b8e2f49ac12c39ef36d6c7eeae759d20eb069ead1e99e87871164f",
+          "size_gb": 3.76
+        },
+        {
+          "id": "husky-cp4a.261205.008.b2-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/husky-ota-cp4a.261205.008.b2-2ca9e1eb.zip",
+          "sha256": "2ca9e1eb2171e8dc73a9d6b0940d4e74fa1685004c7220e4436685fb87426f4f",
+          "size_gb": 2.99
         }
       ]
     },
@@ -146,6 +236,24 @@
           "type": "ota",
           "download_url": "https://dl.google.com/dl/android/aosp/akita-ota-cp4a.261105.040.a1-aa020a42.zip",
           "sha256": "aa020a4270105a497a7fcc72ad3625d316ca57ae29534539f4144609b4f242c9",
+          "size_gb": 2.94
+        },
+        {
+          "id": "akita-cp4a.261205.008.b2-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/akita-cp4a.261205.008.b2-factory-004e5f3a.zip",
+          "sha256": "004e5f3a726f6f34bda82af28253b55c1ef608423e38d50d556df3731fe0d9da",
+          "size_gb": 3.71
+        },
+        {
+          "id": "akita-cp4a.261205.008.b2-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/akita-ota-cp4a.261205.008.b2-a909b014.zip",
+          "sha256": "a909b0144e0b771b14c8c1a37ab070a64d0569ec6bc1bc2dd6802901f6182830",
           "size_gb": 2.94
         }
       ]
@@ -172,6 +280,24 @@
           "download_url": "https://dl.google.com/dl/android/aosp/tokay-ota-cp4a.261105.040.a1-1453afe2.zip",
           "sha256": "1453afe2ee0770392b6bd2fb46df83ef46b391b4d6f3e4b37f7cd23623b24b14",
           "size_gb": 3.15
+        },
+        {
+          "id": "tokay-cp4a.261205.008.b2-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/tokay-cp4a.261205.008.b2-factory-47c089b6.zip",
+          "sha256": "47c089b6ebfc4892dc94ee47ae16249827688ada5942519b81cc793f4fc6e4b3",
+          "size_gb": 4.02
+        },
+        {
+          "id": "tokay-cp4a.261205.008.b2-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/tokay-ota-cp4a.261205.008.b2-d98f3e0d.zip",
+          "sha256": "d98f3e0d66cb2eb0dc7f4024fea9ad0a2e4fa04a4f4e8a6acaa621e0dbe162a1",
+          "size_gb": 3.15
         }
       ]
     },
@@ -196,6 +322,24 @@
           "type": "ota",
           "download_url": "https://dl.google.com/dl/android/aosp/caiman-ota-cp4a.261105.040.a1-24f2da17.zip",
           "sha256": "24f2da17aa136bac9a95fcda7ae3a51a21ac47c79f78032666073e8248d8c36f",
+          "size_gb": 3.15
+        },
+        {
+          "id": "caiman-cp4a.261205.008.b2-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/caiman-cp4a.261205.008.b2-factory-851894ad.zip",
+          "sha256": "851894adea630370ac0295b4d0145b81d6df9d8f76edb2d27991bd646ed0ccdc",
+          "size_gb": 4.03
+        },
+        {
+          "id": "caiman-cp4a.261205.008.b2-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/caiman-ota-cp4a.261205.008.b2-e16c633c.zip",
+          "sha256": "e16c633c82856342bf5a6f5a2047b8e27e65576a46c4b99bc7f12667eb11b731",
           "size_gb": 3.15
         }
       ]
@@ -222,6 +366,24 @@
           "download_url": "https://dl.google.com/dl/android/aosp/komodo-ota-cp4a.261105.040.a1-e1740855.zip",
           "sha256": "e174085532dbb9e588c67d489b5f4d0165a2d7dfaa6051984e5b38422fb24266",
           "size_gb": 3.17
+        },
+        {
+          "id": "komodo-cp4a.261205.008.b2-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/komodo-cp4a.261205.008.b2-factory-323a32e6.zip",
+          "sha256": "323a32e68014b47d6b88d0f4041f00822a14f7677eeaf9c652202ae67bd44053",
+          "size_gb": 4.03
+        },
+        {
+          "id": "komodo-cp4a.261205.008.b2-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/komodo-ota-cp4a.261205.008.b2-507eb8b8.zip",
+          "sha256": "507eb8b8c66ff5a11840c0386d7a8678d2feaabaf531e1537936db1aedf2633e",
+          "size_gb": 3.17
         }
       ]
     },
@@ -246,6 +408,24 @@
           "type": "ota",
           "download_url": "https://dl.google.com/dl/android/aosp/comet-ota-cp4a.261105.040.a1-3bc5d483.zip",
           "sha256": "3bc5d483a80a577007b0976f5fe04c2813c8c90852077db8813dca62e04763e5",
+          "size_gb": 3.11
+        },
+        {
+          "id": "comet-cp4a.261205.008.b2-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/comet-cp4a.261205.008.b2-factory-0175f8fb.zip",
+          "sha256": "0175f8fb7cd7dbd4be8e90ec118d709b85731b7f5b00ff0462bedd6480020122",
+          "size_gb": 3.95
+        },
+        {
+          "id": "comet-cp4a.261205.008.b2-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/comet-ota-cp4a.261205.008.b2-a5069a63.zip",
+          "sha256": "a5069a632c65c508d65f72c4e49adf055a3a0f3e3e47454ea01d243103362546",
           "size_gb": 3.11
         }
       ]
@@ -272,6 +452,24 @@
           "download_url": "https://dl.google.com/dl/android/aosp/tegu-ota-cp4a.261105.040.a1-6d62f4cc.zip",
           "sha256": "6d62f4ccd501443ed1542e8d5053e4f688793b67ae8a9164a269a2e5f39be724",
           "size_gb": 3.15
+        },
+        {
+          "id": "tegu-cp4a.261205.008.b2-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/tegu-cp4a.261205.008.b2-factory-c6346aee.zip",
+          "sha256": "c6346aee9c5909c687ce5d7e769e1ec3736a988c126dab5d5521bc554fbf4c17",
+          "size_gb": 3.94
+        },
+        {
+          "id": "tegu-cp4a.261205.008.b2-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B2",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/tegu-ota-cp4a.261205.008.b2-c7c5790a.zip",
+          "sha256": "c7c5790aff40e3dbb6d51f697effc274565d1a5d60f16b5df89d6ecc93e2d720",
+          "size_gb": 3.15
         }
       ]
     },
@@ -296,6 +494,24 @@
           "type": "ota",
           "download_url": "https://dl.google.com/dl/android/aosp/frankel-ota-cp4a.261105.040.a1-47547d9a.zip",
           "sha256": "47547d9a88e1193667a1ed25ce2e9d54b1b9ef656c16ced00159a2eb480cc575",
+          "size_gb": 3.37
+        },
+        {
+          "id": "frankel-cp4a.261205.008.b3-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B3",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/frankel-cp4a.261205.008.b3-factory-0705902e.zip",
+          "sha256": "0705902e807015e82fd3190b17f848419eee19bbb35a293c9b41f8f1a000f74d",
+          "size_gb": 10.67
+        },
+        {
+          "id": "frankel-cp4a.261205.008.b3-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B3",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/frankel-ota-cp4a.261205.008.b3-8c8f6cd1.zip",
+          "sha256": "8c8f6cd1f9151d3d55ebe94364341f215ba7feab95c27f5889fa7222c289f671",
           "size_gb": 3.37
         }
       ]
@@ -322,6 +538,24 @@
           "download_url": "https://dl.google.com/dl/android/aosp/blazer-ota-cp4a.261105.040.a1-40bbd90f.zip",
           "sha256": "40bbd90f823f526d0245d0952ef926c6f935ca8c80bc5be7745acb5355d5f5d5",
           "size_gb": 3.37
+        },
+        {
+          "id": "blazer-cp4a.261205.008.b3-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B3",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/blazer-cp4a.261205.008.b3-factory-46938c30.zip",
+          "sha256": "46938c30ce3bd7f9b2095f97842defe876ea41a80d5040fc3b5a96d7978c6b0a",
+          "size_gb": 10.65
+        },
+        {
+          "id": "blazer-cp4a.261205.008.b3-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B3",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/blazer-ota-cp4a.261205.008.b3-99488421.zip",
+          "sha256": "99488421f4be9c6d423752b57dcbe3c5397f17dea58924464dd08e0ee2c1a206",
+          "size_gb": 3.37
         }
       ]
     },
@@ -347,6 +581,24 @@
           "download_url": "https://dl.google.com/dl/android/aosp/mustang-ota-cp4a.261105.040.a1-739cd1e6.zip",
           "sha256": "739cd1e6a989c28f008a975a5d6d159fdcc28a8c6f61c5040455f9f98ef0d0fb",
           "size_gb": 3.37
+        },
+        {
+          "id": "mustang-cp4a.261205.008.b3-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B3",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/mustang-cp4a.261205.008.b3-factory-256b98d7.zip",
+          "sha256": "256b98d78764745b86d1f228fff0e362bb3270ac11fac6f244a0979fa6dddab5",
+          "size_gb": 10.66
+        },
+        {
+          "id": "mustang-cp4a.261205.008.b3-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B3",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/mustang-ota-cp4a.261205.008.b3-d0e25231.zip",
+          "sha256": "d0e2523102130d65e84ac9ade63c85efedb90be12e7798cd80fa4eb985bd2774",
+          "size_gb": 3.37
         }
       ]
     },
@@ -371,6 +623,24 @@
           "type": "ota",
           "download_url": "https://dl.google.com/dl/android/aosp/rango-ota-cp4a.261105.040.a1-146023b3.zip",
           "sha256": "146023b367af1cac5ed6b190f451b7648c3d15d1b3a2bba0c8458dcd2ed17e16",
+          "size_gb": 3.36
+        },
+        {
+          "id": "rango-cp4a.261205.008.b3-factory",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B3",
+          "type": "factory",
+          "download_url": "https://dl.google.com/dl/android/aosp/rango-cp4a.261205.008.b3-factory-72696ce7.zip",
+          "sha256": "72696ce76a27f4cbfc5e0061e3ff09e7793c157bd27dba4fff921c0c6cc97371",
+          "size_gb": 10.61
+        },
+        {
+          "id": "rango-cp4a.261205.008.b3-ota",
+          "version": "17.0.0",
+          "build": "CP4A.261205.008.B3",
+          "type": "ota",
+          "download_url": "https://dl.google.com/dl/android/aosp/rango-ota-cp4a.261205.008.b3-81d9e746.zip",
+          "sha256": "81d9e74619a9909d88a4dafb5d045da8f78b6c77ca78ace0ea4fc4992496c4f8",
           "size_gb": 3.36
         }
       ]
